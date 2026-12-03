@@ -1,5 +1,12 @@
-const CACHE_NAME = 'royal-cruise-v1';
-const ASSETS = ['./', './index.html', './manifest.json', './assets/logo-original.jpg'];
+const CACHE_NAME = 'royal-cruise-v2';
+const ASSETS = [
+  './',
+  './index.html',
+  './manifest.json',
+  './assets/logo-original.jpg',
+  './assets/icon-192.png',
+  './assets/icon-512.png'
+];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(ASSETS)));
   self.skipWaiting();
