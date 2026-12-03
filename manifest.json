@@ -1,0 +1,19 @@
+{
+  "name": "ROYAL CRUISE - إدارة المبيعات والعمولات",
+  "short_name": "ROYAL CRUISE",
+  "description": "تطبيق إدارة المبيعات والعمولات والعملاء لـ ROYAL CRUISE",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#082b68",
+  "theme_color": "#082b68",
+  "icons": [
+    {
+      "src": "assets/logo-original.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
